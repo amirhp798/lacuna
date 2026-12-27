@@ -1,13 +1,10 @@
-.env
-.proctor-address
-.play-secrets.json
-node_modules/
 __pycache__/
-.pytest_cache/
 *.pyc
-artifacts/*
-!artifacts/proctor.abi.json
-reports/*
-!reports/.gitkeep
+.venv/
+.pytest_cache/
 .gltest-artifacts/
-.play-secrets.json.tmp
+# test keys and raw receipts
+.live/
+.env
+# keep the reports you want to publish with: git add -f reports/<name>.md
+reports/
